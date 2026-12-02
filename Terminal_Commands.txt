@@ -1,0 +1,5 @@
+iverilog -g2012 -Wall -s tb_cpu -o sim program_counter.v rom_instructions.v instruction_register.v accumulator_register.v alu.v ram.v control_unit.v cpu_main.v tb_cpu.v
+
+vvp sim
+
+~/bin/gtkwave-clean wave.vcd
